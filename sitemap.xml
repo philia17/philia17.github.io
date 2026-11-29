@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://philia17.github.io/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/zh/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/fr/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/" />
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ja/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/" />
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ko/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/" />
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/research/robot-elevator-interaction/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/robot-elevator-interaction/" />
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/zh/research/robot-elevator-interaction/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/robot-elevator-interaction/" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/fr/research/robot-elevator-interaction/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/robot-elevator-interaction/" />
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ja/research/robot-elevator-interaction/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/robot-elevator-interaction/" />
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ko/research/robot-elevator-interaction/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/robot-elevator-interaction/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/robot-elevator-interaction/" />
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/research/pi-engineering-assistant/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/pi-engineering-assistant/" />
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/zh/research/pi-engineering-assistant/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/pi-engineering-assistant/" />
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/fr/research/pi-engineering-assistant/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/pi-engineering-assistant/" />
@@ -132,7 +132,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ja/research/pi-engineering-assistant/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/pi-engineering-assistant/" />
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ko/research/pi-engineering-assistant/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/pi-engineering-assistant/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/pi-engineering-assistant/" />
@@ -152,7 +152,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/research/bangbang-v2/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/bangbang-v2/" />
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/zh/research/bangbang-v2/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/bangbang-v2/" />
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/fr/research/bangbang-v2/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/bangbang-v2/" />
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ja/research/bangbang-v2/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/bangbang-v2/" />
@@ -192,7 +192,7 @@
   </url>
   <url>
     <loc>https://philia17.github.io/ko/research/bangbang-v2/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://philia17.github.io/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/research/bangbang-v2/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/research/bangbang-v2/" />
