@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEKSI — 口袋型單字練習機 · 葉嗣恒</title>
+  <meta name="description" content="LEKSI 結合 LangGraph AI 代理、SwiftUI App 和 Wio Terminal，讓使用者離線練習單字。這裡記錄了一次實際練習和兩項同步測試。">
+  <link rel="canonical" href="https://philia17.github.io/zh/projects/leksi/">
+  <link rel="stylesheet" href="/styles.css?v=20261112-languages">
+  <link rel="stylesheet" href="/projects/leksi/notes.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f8f9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LEKSI — 口袋型單字練習機 · 葉嗣恒">
+  <meta property="og:description" content="LEKSI 結合 LangGraph AI 代理、SwiftUI App 和 Wio Terminal，讓使用者離線練習單字。這裡記錄了一次實際練習和兩項同步測試。">
+  <meta property="og:url" content="https://philia17.github.io/zh/projects/leksi/">
+  <meta property="og:image" content="https://philia17.github.io/assets/display/leksi-wio-iphone-demo.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Wio Terminal 和 LEKSI 的 iPhone App 顯示同一句韓文及其英文翻譯">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LEKSI — 口袋型單字練習機 · 葉嗣恒">
+  <meta name="twitter:description" content="LEKSI 結合 LangGraph AI 代理、SwiftUI App 和 Wio Terminal，讓使用者離線練習單字。這裡記錄了一次實際練習和兩項同步測試。">
+  <meta name="twitter:image" content="https://philia17.github.io/assets/display/leksi-wio-iphone-demo.jpg">
+<link rel="alternate" hreflang="en" href="https://philia17.github.io/projects/leksi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/projects/leksi/">
+<link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/projects/leksi/">
+<link rel="alternate" hreflang="ja" href="https://philia17.github.io/ja/projects/leksi/">
+<link rel="alternate" hreflang="ko" href="https://philia17.github.io/ko/projects/leksi/">
+<link rel="alternate" hreflang="x-default" href="https://philia17.github.io/projects/leksi/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<script src="/language-switch.js?v=20261112-languages" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+  <div class="site-shell" id="top">
+    <header class="masthead">
+      <a class="wordmark" href="/zh/"><span>葉嗣恒<span class="wordmark-sub">工程探索筆記</span></span></a>
+      <nav aria-label="主要導覽"><a href="/zh/#work">項目</a><a href="/zh/#research">研究</a><a href="/zh/#about">關於</a><a href="/zh/#links">聯絡</a></nav>
+<nav class="language-nav" aria-label="語言"><a href="/projects/leksi/" lang="en" hreflang="en" data-language-link>English</a><a href="/zh/projects/leksi/" lang="zh-Hant" hreflang="zh-Hant" data-language-link aria-current="page">繁體中文</a><a href="/fr/projects/leksi/" lang="fr" hreflang="fr" data-language-link>Français</a><a href="/ja/projects/leksi/" lang="ja" hreflang="ja" data-language-link>日本語</a><a href="/ko/projects/leksi/" lang="ko" hreflang="ko" data-language-link>한국어</a></nav>
+</header>
+    <main id="main" tabindex="-1" class="paper-page project-note-page leksi-page">
+      <a class="leksi-back" href="/zh/#leksi">← 返回精選項目</a>
+      <div class="leksi-hero">
+        <div>
+          <p class="section-kicker">首版實機原型 · 2026 年 10 至 12 月</p>
+          <h1>LEKSI</h1>
+          <p class="project-note-lede">我常常查過一個單字，過幾天卻得翻遍聊天紀錄才找得到。於是我做了 LEKSI，讓 AI 代理把查過的單字變成小測驗。手機放在口袋裡，用手上的小裝置就能練習。</p>
+          <div class="paper-links">
+            <a class="ink-button" href="https://www.linkedin.com/feed/update/urn:li:activity:7537802815897911296/" target="_blank" rel="noopener noreferrer">在 LinkedIn 看實機示範 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="/projects/leksi/proposal.pdf" target="_blank" rel="noreferrer" hreflang="en">原始提案 · PDF <span aria-hidden="true">↗</span> <span class="material-language">(英文)</span></a>
+          </div>
+        </div>
+        <figure class="project-figure">
+          <div class="image-mat"><video poster="/assets/display/leksi-wio-iphone-demo.jpg" width="1280" height="720" controls playsinline preload="none" aria-labelledby="clip-caption"><source src="/projects/leksi/shake-and-sync.mp4" type="video/mp4"></video></div>
+          <figcaption id="clip-caption">13 秒 · 搖一下 Wio，iPhone 上就會顯示同一個例句。部分畫面以 4 倍速播放。</figcaption>
+        </figure>
+      </div>
+      <section class="leksi-section" id="lesson" aria-labelledby="lesson-title">
+        <div>
+          <p class="section-kicker">01 / 實際練習</p>
+          <h2 id="lesson-title">一首歌，五張單字卡</h2>
+          <p>我請 LEKSI 的 AI 代理 Ask 從 NewJeans 的〈Ditto〉挑出五個單字。預覽並確認這組單字卡後，我就把手機收起來了。</p>
+        </div>
+        <dl class="leksi-counts">
+          <div><dt>裝置收到的單字卡</dt><dd><strong>5/5</strong><p>Wio 確認已收齊五張單字卡，可以離線練習。</p></dd></div>
+          <div><dt>第一次就答對的題目</dt><dd><strong>4/5</strong><p>不用提示，我第一次就答對了四題。Ask 列出漏掉的「<span lang="ko">어느새</span>」，讓我知道下一次要複習哪個字。</p></dd></div>
+        </dl>
+      </section>
+      <section class="leksi-section" id="system" aria-labelledby="system-title">
+        <div>
+          <p class="section-kicker">02 / 系統設計</p>
+          <h2 id="system-title">各裝置怎麼分工</h2>
+        </div>
+        <div class="leksi-copy">
+          <p>我用 SwiftUI 開發 iOS App，也做了網頁版，兩邊都能準備練習。Mac 上的 Python 服務把單字和作答紀錄存進 SQLite。以 LangGraph 搭建的 AI 代理會查字典，也能參考過去的作答紀錄，建議接下來練什麼。</p>
+          <p>以前我說「先給我看看」，系統有時會直接把單字卡送到 Wio。後來我把選材和傳送分成兩個步驟。現在可以先預覽，過一會兒再打開對話，確認後送出同一組卡片。</p>
+          <p>Wio 下載單字卡後就能在本機判斷對錯。它和 Mac 連上同一個 Wi-Fi 時，兩者直接透過 MQTT over TLS 同步。離開這個網路後，iPhone 可以用低功耗藍牙（Bluetooth LE）接收 Wio 的更新，再透過 HTTPS 轉傳給 Mac。</p>
+        </div>
+      </section>
+      <section class="leksi-section" id="tests" aria-labelledby="tests-title">
+        <div>
+          <p class="section-kicker">03 / 實機測試</p>
+          <h2 id="tests-title">斷線後，紀錄還在嗎？</h2>
+        </div>
+        <div class="leksi-copy">
+          <p><strong>離線練習。</strong>我讓 Wio 保持開機，暫停同步後答了十題。恢復同步時，Mac 的資料庫收齊了十筆紀錄，沒有重複。</p>
+          <p><strong>背景轉傳。</strong>我在家讓 iPhone App 在背景執行一小時，期間 Mac 共檢查了 719 次。每次檢查時，距離上次收到 Wio 更新最久為 5.86 秒。</p>
+        </div>
+      </section>
+      <a class="text-link" href="/zh/#leksi">← 返回精選項目</a>
+    </main>
+    <footer class="footer"><span>© 2026 Siheng Ye</span><span>這本筆記，仍在繼續寫。</span><a href="/zh/">首頁 ↑</a></footer>
+  </div>
+</body>
+</html>

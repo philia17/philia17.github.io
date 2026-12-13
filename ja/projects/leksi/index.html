@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEKSI — 手のひらサイズの単語学習端末 · Siheng Ye</title>
+  <meta name="description" content="LEKSIは、LangGraphで構築したAIエージェント、SwiftUIで開発したアプリ、Wio Terminalを組み合わせ、オフラインでも単語を復習できるようにしたシステムです。実際の学習例と同期テストの結果を紹介します。">
+  <link rel="canonical" href="https://philia17.github.io/ja/projects/leksi/">
+  <link rel="stylesheet" href="/styles.css?v=20261112-languages">
+  <link rel="stylesheet" href="/projects/leksi/notes.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f8f9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LEKSI — 手のひらサイズの単語学習端末 · Siheng Ye">
+  <meta property="og:description" content="LEKSIは、LangGraphで構築したAIエージェント、SwiftUIで開発したアプリ、Wio Terminalを組み合わせ、オフラインでも単語を復習できるようにしたシステムです。実際の学習例と同期テストの結果を紹介します。">
+  <meta property="og:url" content="https://philia17.github.io/ja/projects/leksi/">
+  <meta property="og:image" content="https://philia17.github.io/assets/display/leksi-wio-iphone-demo.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="同じ韓国語の例文と英訳を表示するWio TerminalとLEKSIのiPhoneアプリ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LEKSI — 手のひらサイズの単語学習端末 · Siheng Ye">
+  <meta name="twitter:description" content="LEKSIは、LangGraphで構築したAIエージェント、SwiftUIで開発したアプリ、Wio Terminalを組み合わせ、オフラインでも単語を復習できるようにしたシステムです。実際の学習例と同期テストの結果を紹介します。">
+  <meta name="twitter:image" content="https://philia17.github.io/assets/display/leksi-wio-iphone-demo.jpg">
+<link rel="alternate" hreflang="en" href="https://philia17.github.io/projects/leksi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://philia17.github.io/zh/projects/leksi/">
+<link rel="alternate" hreflang="fr" href="https://philia17.github.io/fr/projects/leksi/">
+<link rel="alternate" hreflang="ja" href="https://philia17.github.io/ja/projects/leksi/">
+<link rel="alternate" hreflang="ko" href="https://philia17.github.io/ko/projects/leksi/">
+<link rel="alternate" hreflang="x-default" href="https://philia17.github.io/projects/leksi/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ko_KR">
+<script src="/language-switch.js?v=20261112-languages" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <div class="site-shell" id="top">
+    <header class="masthead">
+      <a class="wordmark" href="/ja/"><span>Siheng Ye<span class="wordmark-sub">エンジニアのノート</span></span></a>
+      <nav aria-label="メインナビゲーション"><a href="/ja/#work">プロジェクト</a><a href="/ja/#research">研究</a><a href="/ja/#about">プロフィール</a><a href="/ja/#links">連絡先</a></nav>
+<nav class="language-nav" aria-label="言語"><a href="/projects/leksi/" lang="en" hreflang="en" data-language-link>English</a><a href="/zh/projects/leksi/" lang="zh-Hant" hreflang="zh-Hant" data-language-link>繁體中文</a><a href="/fr/projects/leksi/" lang="fr" hreflang="fr" data-language-link>Français</a><a href="/ja/projects/leksi/" lang="ja" hreflang="ja" data-language-link aria-current="page">日本語</a><a href="/ko/projects/leksi/" lang="ko" hreflang="ko" data-language-link>한국어</a></nav>
+</header>
+    <main id="main" tabindex="-1" class="paper-page project-note-page leksi-page">
+      <a class="leksi-back" href="/ja/#leksi">← 主なプロジェクトへ戻る</a>
+      <div class="leksi-hero">
+        <div>
+          <p class="section-kicker">初号機の開発 · 2026年10〜12月</p>
+          <h1>LEKSI</h1>
+          <p class="project-note-lede">以前調べた単語を探すたびに、チャットの履歴を何度もさかのぼっていました。そこで、AIエージェントが調べた単語をクイズにする学習端末「LEKSI」を作りました。スマートフォンをポケットに入れたまま復習できます。</p>
+          <div class="paper-links">
+            <a class="ink-button" href="https://www.linkedin.com/feed/update/urn:li:activity:7537802815897911296/" target="_blank" rel="noopener noreferrer">LinkedInで実機デモを見る <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="/projects/leksi/proposal.pdf" target="_blank" rel="noreferrer" hreflang="en">当初の企画書 · PDF <span aria-hidden="true">↗</span> <span class="material-language">(英語)</span></a>
+          </div>
+        </div>
+        <figure class="project-figure">
+          <div class="image-mat"><video poster="/assets/display/leksi-wio-iphone-demo.jpg" width="1280" height="720" controls playsinline preload="none" aria-labelledby="clip-caption"><source src="/projects/leksi/shake-and-sync.mp4" type="video/mp4"></video></div>
+          <figcaption id="clip-caption">13秒 · Wioを振ると、同じ例文がiPhoneにも表示されます。一部は4倍速で再生されます。</figcaption>
+        </figure>
+      </div>
+      <section class="leksi-section" id="lesson" aria-labelledby="lesson-title">
+        <div>
+          <p class="section-kicker">01 / 学習の一例</p>
+          <h2 id="lesson-title">1曲から作った5枚の単語カード</h2>
+          <p>LEKSIのAIエージェント「Ask」に、NewJeansの「Ditto」から単語を5つ選んでもらいました。カードの内容を確認してセットを確定し、スマートフォンをしまいました。</p>
+        </div>
+        <dl class="leksi-counts">
+          <div><dt>受信したカード</dt><dd><strong>5/5</strong><p>Wioで5枚すべての受信を確認し、オフラインで練習を始められる状態になりました。</p></dd></div>
+          <div><dt>初回で正解した単語</dt><dd><strong>4/5</strong><p>ヒントなしで4語を思い出せました。私が間違えた単語「<span lang="ko">어느새</span>」をAskが表示してくれたので、次に何を復習すればよいか分かりました。</p></dd></div>
+        </dl>
+      </section>
+      <section class="leksi-section" id="system" aria-labelledby="system-title">
+        <div>
+          <p class="section-kicker">02 / システム設計</p>
+          <h2 id="system-title">各端末の役割</h2>
+        </div>
+        <div class="leksi-copy">
+          <p>練習の準備ができるよう、SwiftUIを使ったiOSアプリとWeb画面を開発しました。MacではPythonのサービスが単語と回答をSQLiteに保存します。LangGraphで構築したエージェントは、辞書や学習履歴を参照して、次に練習する内容を提案できます。</p>
+          <p>当初は「まず見せて」と頼むだけで、カードがWioに送られてしまうことがありました。そこで、教材を選ぶ処理と送信する処理を分けました。今はプレビューで内容を確認し、後からチャットを開き直して同じカードを送れます。</p>
+          <p>Wioはダウンロードしたカードへの回答を端末上で採点します。Macと同じWi-Fiに接続しているときは、MQTT over TLSで直接同期します。外出先では、iPhoneがBluetooth LEでWioからデータを受け取り、HTTPSでMacに中継できます。</p>
+        </div>
+      </section>
+      <section class="leksi-section" id="tests" aria-labelledby="tests-title">
+        <div>
+          <p class="section-kicker">03 / 実機テスト</p>
+          <h2 id="tests-title">同期を止めても回答は残るか</h2>
+        </div>
+        <div class="leksi-copy">
+          <p><strong>オフラインでの練習。</strong>Wioの電源を入れたまま同期を止め、10問に答えました。同期を再開すると、10件の回答がすべてMacのデータベースに重複なく記録されました。</p>
+          <p><strong>バックグラウンドでの中継。</strong>自宅でiPhoneアプリを1時間バックグラウンドで動かし、Mac側で719回、Wioから届いた最新データの時刻を確認しました。最後の更新から確認時点までの経過時間は最長で5.86秒でした。</p>
+        </div>
+      </section>
+      <a class="text-link" href="/ja/#leksi">← 主なプロジェクトへ戻る</a>
+    </main>
+    <footer class="footer"><span>© 2026 Siheng Ye</span><span>このノートは、これからも書き続けます。</span><a href="/ja/">ホーム ↑</a></footer>
+  </div>
+</body>
+</html>
